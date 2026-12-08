@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 210" width="250" height="210">
+  <rect width="250" height="210" fill="#d6dbee"/>
+  <rect x="85" y="60" width="80" height="60" rx="6" fill="none" stroke="#4f54d6" stroke-width="5"/>
+  <circle cx="108" cy="82" r="7" fill="#4f54d6"/>
+  <path d="M90 115 L118 92 L136 108 L150 98 L162 115 Z" fill="#4f54d6"/>
+  <text x="125" y="160" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#1d2140">Тут буде твій малюнок</text>
+</svg>

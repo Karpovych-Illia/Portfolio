@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакти — Ілля Карпович</title>
+  <meta name="description" content="Портфоліо Іллі Карповича, студента групи 21-ІСТ: сайти, Telegram-боти, малюнки.">
+  <link rel="icon" type="image/svg+xml" href="images/img.png">
+  <link rel="stylesheet" type="text/css" href="css/normalize.css">
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+  <script src="js/script.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div>
+        <h1>Ілля Карпович</h1>
+        <h2>Студент групи 21-ІСТ. Програмування, малюнки, Telegram-боти</h2>
+      </div>
+      <div class="square" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <nav>
+    <div class="container nav-inner">
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="info.html">Про мене</a></li>
+        <li><a href="gallery.html">Роботи</a></li>
+        <li><a href="form.html" class="active" aria-current="page">Контакти</a></li>
+      </ul>
+      <button type="button" id="theme-toggle" aria-label="Змінити тему сайту">Темна тема</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h2>Контакти</h2>
+    <ul class="contact-list">
+      <li><span>Telegram</span><a href="https://t.me/L1ptsonchick" target="_blank" rel="noopener">@L1ptsonchick</a></li>
+      <li><span>GitHub</span><a href="https://github.com/Karpovych-Illia" target="_blank" rel="noopener">github.com/Karpovych-Illia</a></li>
+    </ul>
+    <p class="muted">Найшвидше відповідаю в Telegram.</p>
+
+    <h2>Залишити повідомлення</h2>
+    <form class="comment-form" action="#" method="post" name="comment" id="comment">
+      <div class="field">
+        <label for="author">Ім’я</label>
+        <input type="text" name="author" id="author" size="25" required>
+      </div>
+      <div class="field">
+        <label for="email">Пошта</label>
+        <input type="email" name="email" id="email" size="25" required>
+      </div>
+      <div class="field">
+        <label for="message">Повідомлення</label>
+        <textarea name="message" id="message" cols="48" rows="8" required></textarea>
+      </div>
+      <input type="submit" id="submit" value="Надіслати">
+      <p id="form-status" role="status"></p>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2026 Ілля Карпович, група 21-ІСТ</p>
+  </footer>
+</body>
+</html>
