@@ -2,87 +2,72 @@
 <html lang="uk">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ілля Карпович — портфоліо</title>
-  <meta name="description" content="Портфоліо Іллі Карповича, студента групи 21-ІСТ: сайти, Telegram-боти, малюнки.">
-  <link rel="icon" type="image/svg+xml" href="images/img.png">
-  <link rel="stylesheet" type="text/css" href="css/normalize.css">
-  <link rel="stylesheet" type="text/css" href="css/style.css">
-  <script src="js/script.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ілля Карпович — резюме (CV)</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <div class="container header-inner">
+  <div id="progress"></div>
+  <header class="top">
+    <div class="container bar">
       <div>
         <h1>Ілля Карпович</h1>
-        <h2>Студент групи 21-ІСТ. Програмування, малюнки, Telegram-боти</h2>
+        <p>Студент групи 21-ІСТ · Сторінка-резюме (CV)</p>
       </div>
-      <div class="square" aria-hidden="true"></div>
+      <div class="tools">
+        <button class="dot" data-color="#8b8bff" style="background:#8b8bff" aria-label="Фіолетовий"></button>
+        <button class="dot" data-color="#34d399" style="background:#34d399" aria-label="Зелений"></button>
+        <button class="dot" data-color="#fbbf24" style="background:#fbbf24" aria-label="Жовтий"></button>
+        <button id="font-minus" class="btn">A−</button>
+        <button id="font-plus" class="btn">A+</button>
+        <button id="theme-btn" class="btn">Світла тема</button>
+      </div>
     </div>
   </header>
 
-  <nav>
-    <div class="container nav-inner">
-      <ul>
-        <li><a href="index.html" class="active" aria-current="page">Головна</a></li>
-        <li><a href="info.html">Про мене</a></li>
-        <li><a href="gallery.html">Роботи</a></li>
-        <li><a href="form.html">Контакти</a></li>
-      </ul>
-      <button type="button" id="theme-toggle" aria-label="Змінити тему сайту">Темна тема</button>
-    </div>
-  </nav>
-
   <main class="container">
     <section class="hero">
-      <img class="avatar" src="images/photo.jpg" alt="Фото Іллі Карповича" onerror="this.onerror=null;this.src='images/avatar.svg'">
+      <img src="images/avatar.svg" alt="Фото Іллі Карповича">
       <div>
         <h2>Привіт, я Ілля</h2>
-        <p>Я студент групи 21-ІСТ і займаюся програмуванням. Роблю сайти, пишу Telegram-боти та малюю. На цьому сайті зібрані мої роботи й контакти.</p>
-        <div class="btn-row">
-          <a class="btn" href="gallery.html">Дивитися роботи</a>
-          <a class="btn ghost" href="https://t.me/L1ptsonchick" target="_blank" rel="noopener">Написати в Telegram</a>
-        </div>
+        <p>Студент 2 курсу, створюю сайти та Telegram-боти. Це моє інтерактивне резюме.</p>
+        <p id="hint" class="hint">Наведіть курсор на навичку, щоб побачити підказку.</p>
       </div>
     </section>
 
-    <h2>Навички</h2>
-    <ul class="tags">
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JavaScript</li>
-      <li>Git</li>
-      <li>Python</li>
-      <li>Англійська мова</li>
-    </ul>
+    <section>
+      <h2>Навчання</h2>
+      <div id="education" class="edu-grid"></div>
+    </section>
 
-    <h2>Чим я займаюся</h2>
-    <div class="interests">
-      <div>
-        <h3>Програмування</h3>
-        <p>Сайти на замовлення, боти для Telegram і проєкти на GitHub.</p>
-      </div>
-      <div>
-        <h3>Малювання</h3>
-        <p>Малюю у вільний час. Добірка робіт є в галереї.</p>
-      </div>
-      <div>
-        <h3>Фільми</h3>
-        <p>Люблю дивитися кіно й шукати щось нове для перегляду.</p>
-      </div>
-    </div>
+    <section>
+      <h2>Навички <span id="count" class="badge"></span></h2>
+      <input id="filter" type="search" placeholder="Пошук навички…">
+      <ul id="skills" class="chips"></ul>
+      <form id="skill-form" class="row">
+        <input id="skill-input" type="text" placeholder="Нова навичка" maxlength="20">
+        <button class="btn primary" type="submit">Додати</button>
+      </form>
+      <p id="skill-msg" class="msg"></p>
+    </section>
 
-    <h2>З галереї</h2>
-    <div class="inline-img">
-      <img src="images/art1.jpg" alt="Малюнок 1" loading="lazy" onerror="this.onerror=null;this.src='images/placeholder.svg'">
-      <img src="images/art2.jpg" alt="Малюнок 2" loading="lazy" onerror="this.onerror=null;this.src='images/placeholder.svg'">
-      <img src="images/art3.jpg" alt="Малюнок 3" loading="lazy" onerror="this.onerror=null;this.src='images/placeholder.svg'">
-    </div>
-    <p><a href="gallery.html">Уся галерея та проєкти</a></p>
+    <section id="contacts">
+      <h2>Контакти</h2>
+      <div class="contacts-grid">
+        <a class="card" href="https://t.me/L1ptsonchick">Telegram</a>
+        <a class="card" href="https://github.com/Karpovych-Illia">GitHub</a>
+        <a class="card" href="https://karpovych-illia.github.io/Portfolio/">Портфоліо</a>
+      </div>
+      <form id="msg-form">
+        <input id="msg-name" type="text" placeholder="Ваше ім’я">
+        <textarea id="msg-text" rows="3" maxlength="200" placeholder="Повідомлення"></textarea>
+        <div class="row"><button class="btn primary" type="submit">Надіслати</button>
+        <span id="counter" class="hint">0 / 200</span></div>
+      </form>
+      <ul id="messages" class="msgs"></ul>
+    </section>
   </main>
-
-  <footer>
-    <p>© 2026 Ілля Карпович, група 21-ІСТ</p>
-  </footer>
+  <footer>© 2026 Ілля Карпович, група 21-ІСТ</footer>
+  <script src="js/script.js"></script>
 </body>
 </html>
